@@ -14,7 +14,7 @@
   "dependencies": {
     "@hookform/resolvers": "^3.4.0",
     "@infograph-ai/shared": "*",
-    "axios": "^1.7.0",
+    "axios": "^1.23.0",
     "clsx": "^2.1.0",
     "framer-motion": "^11.0.0",
     "gifenc": "^1.0.3",
